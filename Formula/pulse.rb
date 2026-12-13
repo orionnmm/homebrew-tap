@@ -5,21 +5,21 @@
 class Pulse < Formula
   desc "A lightweight, terminal-native system observability tool."
   homepage "https://github.com/orionnmm/pulse"
-  version "1.0.1"
+  version "1.0.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/orionnmm/pulse/releases/download/v1.0.1/pulse_1.0.1_darwin_amd64.tar.gz"
-      sha256 "f1423ad5f458c30c4a2d51aee64786e211f6e56c6433f7b98871b5f9f01ae233"
+      url "https://github.com/orionnmm/pulse/releases/download/v1.0.2/pulse_1.0.2_darwin_amd64.tar.gz"
+      sha256 "cd7083e3b017a3159839af8d4019a91798ef79bdc55d62fc74fb7dd859c48768"
 
       define_method(:install) do
         bin.install "pulse"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/orionnmm/pulse/releases/download/v1.0.1/pulse_1.0.1_darwin_arm64.tar.gz"
-      sha256 "9ca90f89ab6d1489d0633118710234f379a0754b030dfbd1caf41f1b18a14e72"
+      url "https://github.com/orionnmm/pulse/releases/download/v1.0.2/pulse_1.0.2_darwin_arm64.tar.gz"
+      sha256 "841c1646623a003bad2ecc8afd41801464575b556af6f3d8bc465ae6386316bd"
 
       define_method(:install) do
         bin.install "pulse"
@@ -29,15 +29,15 @@ class Pulse < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/orionnmm/pulse/releases/download/v1.0.1/pulse_1.0.1_linux_amd64.tar.gz"
-      sha256 "1a681a79f80d8c8949ddd242c777f0e2415a0d55ee6c3c272844eee8f0ab0142"
+      url "https://github.com/orionnmm/pulse/releases/download/v1.0.2/pulse_1.0.2_linux_amd64.tar.gz"
+      sha256 "ac54044a902c7eac1233584d7935b8cd07c8012037799d8d540695107762d430"
       define_method(:install) do
         bin.install "pulse"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/orionnmm/pulse/releases/download/v1.0.1/pulse_1.0.1_linux_arm64.tar.gz"
-      sha256 "f4247e3db6ec614716e8229174b639bf9a3748044db35a403b3846cd3bbcbe9b"
+      url "https://github.com/orionnmm/pulse/releases/download/v1.0.2/pulse_1.0.2_linux_arm64.tar.gz"
+      sha256 "172d2125b5a3112f4db1e648ee8978b9789bef330d987bff4ae1f7e1e4b9eff2"
       define_method(:install) do
         bin.install "pulse"
       end
